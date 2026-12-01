@@ -55,11 +55,3 @@ console.log("------------salary of all hired employees---------------");
 
 
 // 3. Find the sum of first N natural numbers using recursion
-
-echo "# jsexam2Oct" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/sanhashameer60-hash/jsexam2Oct.git
-git push -u origin main
